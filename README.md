@@ -6,6 +6,10 @@ An open research platform for stuttering detection, speech variability, and disf
 
 [**Open the interactive speech lab**](https://rasolijokar.github.io/stutterpilot/) · [What AI Misses](https://rasolijokar.github.io/stutterpilot/#audit) · [Model Validation](https://rasolijokar.github.io/stutterpilot/#results) · [Downloads](https://rasolijokar.github.io/stutterpilot/#library)
 
+[**Speech Studio guide**](web/STUDIO.md) · [Try the two-caption exercise](https://rasolijokar.github.io/stutterpilot/#experiment)
+
+The live studio adds synchronized sample playback, assisted review, printable reports and interactive guest-level comparisons. The web updates on `main` use the archived detector and results.
+
 **Primary result** · Across 40 inferred guests with at least eight test clips, agreement between StutterPilot’s calibrated clip rates and listener majority rates was **ICC 0.65 (95% CI 0.47–0.80)**. The held-out test included 668 clips from 55 inferred guests. These rates describe three-second windows. Clinical validation against percent syllables stuttered remains future work.
 
 **How much disfluency survives transcription?** Listen to an English sample, move between three-second windows, and compare the StutterPilot ASR draft with the unadapted baseline and the reference. You can also review your own non-sensitive audio locally in a compatible browser.
