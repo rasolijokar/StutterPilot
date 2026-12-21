@@ -2,7 +2,7 @@
 
 [Open the studio](https://rasolijokar.github.io/stutterpilot/) · [Caption exercise](https://rasolijokar.github.io/stutterpilot/#experiment) · [Validation](https://rasolijokar.github.io/stutterpilot/#results)
 
-The web interface on main extends the [archived research release](https://doi.org/10.5281/zenodo.25430483). The V3 detector, thresholds, transcription adapter and held-out results are unchanged. The interface runs from static files. First assemble runtime assets as described in web/README.md. For local testing, run `python -m http.server 8000 --directory web` from the repository root and visit http://localhost:8000/.
+The [v2026.12.20 interface release](https://doi.org/10.5281/zenodo.25470814) extends the [archived research release](https://doi.org/10.5281/zenodo.25430483). The V3 detector, thresholds, transcription adapter and held-out results are unchanged. The interface runs from static files. First assemble runtime assets as described in web/README.md. For local testing, run `python -m http.server 8000 --directory web` from the repository root and visit http://localhost:8000/.
 
 ## A two-minute tour
 
