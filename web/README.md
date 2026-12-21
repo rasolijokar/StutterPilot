@@ -29,7 +29,7 @@ Analysis runs in a worker. Model weights come from Hugging Face on first run or 
 
 ## Interpretation
 
-The listening challenge streams publisher-hosted audio on demand. These ten deliberately selected examples cannot estimate accuracy. The human reference is the majority of SEP votes per event. A skipped or uncertain vote leaves all three denominators. The session tracker compares the percentage of flagged windows within one person's recordings. Its example log is fictional. Effort is self-reported. Neither measure estimates percentage of syllables stuttered.
+The homepage plays two three-second excerpts from the built-in synthetic recording. The listening exercise uses all five excerpts. Compare responses with the script and detector flags. These examples cannot estimate accuracy. Open **Analyze speech** and expand **Advanced analysis** for the detector heatmap and transcript alignment. The session tracker compares the percentage of flagged windows within one person's recordings. Its example log is fictional. Effort is self-reported. Neither measure estimates percentage of syllables stuttered.
 
 The microphone requires HTTPS or localhost. Spectral views use a Hann window of 512 samples at 16 kHz. The pitch trace uses autocorrelation and can contain octave errors. Sensitivity subtracts the score after muting a slice from its original score. This perturbation can create acoustic artifacts. It cannot tell us the precise instant of a disfluency. Mask generation checks the locally synthesized waveform against shipped scores. If synthesis differs, use the exact deployed synthetic sample for this check.
 

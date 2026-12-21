@@ -6,7 +6,7 @@
 
 An open research platform for stuttering detection, speech variability, and disfluency-aware speech recognition.
 
-[**Open the interactive speech lab**](https://rasolijokar.github.io/stutterpilot/) · [What AI Misses](https://rasolijokar.github.io/stutterpilot/#audit) · [Model Validation](https://rasolijokar.github.io/stutterpilot/#results) · [Downloads](https://rasolijokar.github.io/stutterpilot/#library)
+[**Listen to an example**](https://rasolijokar.github.io/stutterpilot/) · [Analyze speech](https://rasolijokar.github.io/stutterpilot/#lab) · [What AI Misses](https://rasolijokar.github.io/stutterpilot/#audit) · [Model Validation](https://rasolijokar.github.io/stutterpilot/#results) · [Downloads](https://rasolijokar.github.io/stutterpilot/#library)
 
 [**Speech Studio guide**](web/STUDIO.md) · [Try the two-caption exercise](https://rasolijokar.github.io/stutterpilot/#experiment)
 
@@ -18,7 +18,7 @@ The live studio adds synchronized sample playback, assisted review, printable re
 
 [One-minute demo](https://rasolijokar.github.io/stutterpilot/StutterPilot-60s.mp4) · [Report · PDF](docs/StutterPilot_Report.pdf) · [Results · JSON](results/StutterPilot_results.json) · [SHA-256](results/SHA256SUMS) · [Model card](MODEL_CARD.md) · [Protocol](PLAN.md) · [Web code](web/)
 
-[Listener training](https://rasolijokar.github.io/stutterpilot/#challenge) · [Session tracker](https://rasolijokar.github.io/stutterpilot/#tracker) · [Lab guide](docs/Lab_guide.pdf)
+[Listener training](https://rasolijokar.github.io/stutterpilot/#challenge) · [Speaking journal](https://rasolijokar.github.io/stutterpilot/#tracker) · [Lab guide](docs/Lab_guide.pdf)
 
 Review five synthetic excerpts against the script and detector marks. In the lab, record a short English sample, inspect pitch and level, or mute a 300 ms slice to see how the detector responds. Session summaries stay in the browser until exported. A separate comparison on 100 additional episodes gave inconclusive evidence of an overall gain with V4 and more false block alarms. The interactive lab still uses V3. The episode comparison does not establish external clinical validity.
 
