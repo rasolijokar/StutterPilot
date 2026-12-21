@@ -2,7 +2,7 @@
 
 [![Browser checks](https://github.com/rasolijokar/StutterPilot/actions/workflows/checks.yml/badge.svg)](https://github.com/rasolijokar/StutterPilot/actions/workflows/checks.yml)
 
-[**Zenodo · v2026.12.19**](https://doi.org/10.5281/zenodo.25430483) · [All versions](https://doi.org/10.5281/zenodo.25430482)
+[**Zenodo · v2026.12.20**](https://doi.org/10.5281/zenodo.25470814) · [All versions](https://doi.org/10.5281/zenodo.25430482)
 
 An open research platform for stuttering detection, speech variability, and disfluency-aware speech recognition.
 
@@ -147,9 +147,9 @@ Respect each source's use conditions, including original publishers' rights to r
 
 ## Citation and reuse
 
-Rasoli Jokar, A. H. (2026). *StutterPilot: Stuttering detection and speech variability* (Version v2026.12.19) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25430483](https://doi.org/10.5281/zenodo.25430483)
+Rasoli Jokar, A. H. (2026). *StutterPilot: Stuttering detection and speech variability* (Version v2026.12.20) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25470814](https://doi.org/10.5281/zenodo.25470814)
 
-Cite this version to identify the exact code and results. For the project across releases, use [10.5281/zenodo.25430482](https://doi.org/10.5281/zenodo.25430482).
+Cite this version for the updated speech variability journal and interactive learning tools. For the original archived V3 detector and held-out research results, cite [v2026.12.19](https://doi.org/10.5281/zenodo.25430483). The model and research results are unchanged. For the project across releases, use [10.5281/zenodo.25430482](https://doi.org/10.5281/zenodo.25430482).
 
 [Download BibTeX](StutterPilot.bib) · [Watch the one-minute demo](https://rasolijokar.github.io/stutterpilot/StutterPilot-60s.mp4) · [Contact](mailto:rasoliam@msu.edu)
 
