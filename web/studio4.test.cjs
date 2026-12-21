@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const audit=require('./compare.js');
 const sample=require('./sample.json');
-const results=require('./StutterPilot_results.json');
+const results=require(require('node:fs').existsSync(__dirname+'/StutterPilot_results.json')?'./StutterPilot_results.json':'../results/StutterPilot_results.json');
 assert.deepEqual(audit.count(sample),{paired:5,checks:[[2,1,2],[1,0,2]]});
 assert.equal(audit.count([{text:'um',pilot:'um'}]).paired,0);
 assert.equal(audit.count([{ref:'um',text:'um'}]).paired,0);

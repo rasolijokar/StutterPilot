@@ -1,5 +1,7 @@
 # StutterPilot
 
+[![Browser checks](https://github.com/rasolijokar/StutterPilot/actions/workflows/checks.yml/badge.svg)](https://github.com/rasolijokar/StutterPilot/actions/workflows/checks.yml)
+
 [**Zenodo · v2026.12.19**](https://doi.org/10.5281/zenodo.25430483) · [All versions](https://doi.org/10.5281/zenodo.25430482)
 
 An open research platform for stuttering detection, speech variability, and disfluency-aware speech recognition.
@@ -16,9 +18,9 @@ The live studio adds synchronized sample playback, assisted review, printable re
 
 [One-minute demo](https://rasolijokar.github.io/stutterpilot/StutterPilot-60s.mp4) · [Report · PDF](docs/StutterPilot_Report.pdf) · [Results · JSON](results/StutterPilot_results.json) · [SHA-256](results/SHA256SUMS) · [Model card](MODEL_CARD.md) · [Protocol](PLAN.md) · [Web code](web/)
 
-[Listening challenge](https://rasolijokar.github.io/stutterpilot/#challenge) · [Session tracker](https://rasolijokar.github.io/stutterpilot/#tracker) · [Lab guide](docs/Lab_guide.pdf)
+[Listener training](https://rasolijokar.github.io/stutterpilot/#challenge) · [Session tracker](https://rasolijokar.github.io/stutterpilot/#tracker) · [Lab guide](docs/Lab_guide.pdf)
 
-Try ten selected podcast windows before revealing the detector and majority labels. In the lab, record a short English sample, inspect pitch and level, or mute a 300 ms slice to see how the detector responds. Session summaries stay in the browser until exported. A separate comparison on 100 additional episodes gave inconclusive evidence of an overall gain with V4 and more false block alarms. The interactive lab still uses V3. The episode comparison does not establish external clinical validity.
+Review five synthetic excerpts against the script and detector marks. In the lab, record a short English sample, inspect pitch and level, or mute a 300 ms slice to see how the detector responds. Session summaries stay in the browser until exported. A separate comparison on 100 additional episodes gave inconclusive evidence of an overall gain with V4 and more false block alarms. The interactive lab still uses V3. The episode comparison does not establish external clinical validity.
 
 ## StutterPilot ASR pilot
 
@@ -154,3 +156,21 @@ Cite this version to identify the exact code and results. For the project across
 The date identifies the software release. The detector and its locked test results remain V3. The built-in 15-second sample has precomputed predictions. It is synthetic. The detector flagged both word repetitions but missed both fillers. Fresh analysis, including reanalysis of the sample, may download about 668 MB of weights. Use a recent desktop browser. For adults 18 and older. Use only your own voice or recordings you have permission to use.
 
 The [MIT license](LICENSE) applies to original code by Amir Hossein Rasoli Jokar. The separate notices for Apple, AImpower and Apache-licensed material remain in effect. Models, third-party software, data and podcast audio retain their respective terms. No podcast recordings are included. Cite the underlying resources separately when you use them.
+
+## Research plan
+
+[Responsible AI](https://rasolijokar.github.io/stutterpilot/#responsible) · [Instructor guide](web/Instructor-guide.pdf) · [One-page summary](web/At-a-glance.pdf)
+
+The benchmark is complete. The browser journal is a prototype with fictional examples. There is no active recruitment, visitor data collection or established benefit. No ethics approval has been obtained for the proposed usability study. Before recruitment we plan to seek institutional review board approval for think-aloud sessions and a two-week diary pilot with adults who stutter. Questions will cover pressure to sound fluent, use of listener requests in real conversations, and interpretation of self-report versus model output. A separate future study would require independent clinician syllable counts.
+
+The journal keeps entries and custom messages in tab memory. Its display preference uses session storage. Exported JSON may include personally sensitive dates, messages, ratings and optional detector counts. Counts remain in exports even when hidden. Keep exports private. Closing or refreshing the tab can erase changes. The site adds no accounts, cookies or analytics. Model files may be cached locally and the selected theme is a browser preference. See [browser checks and limits](web/STUDIO.md), [inference](web/analyze.mjs) and [journal logic](web/journal.js).
+
+### Check the interface
+
+Run from the repository root on Node 22 or newer. No model downloads are needed for these tests.
+
+~~~sh
+node web/journal.test.cjs && node web/studio4.test.cjs && node web/qa.mjs
+~~~
+
+The interface update leaves the archived V3 weights, cutoffs, adapter and published result files unchanged.
