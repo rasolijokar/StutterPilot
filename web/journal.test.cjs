@@ -18,7 +18,7 @@ const file={format:'SP-log-v2',model:'v3',sessions:log};
 assert.deepEqual(merge(log,file),log);
 assert.deepEqual(merge([],JSON.parse(JSON.stringify(file))),log);
 assert.equal(clean({...base,next:0}).next,0);
-for(let bad of [base,{...a,next:7},{...a,message:'yes'},{...a,effort:-1},{...a,discomfort:11},{...a,c:10},{...a,date:'2026-02-31T10:10'},{...legacy,n:0},{...legacy,counts:[4,1,1,0,0,0]}]){
+for(let bad of [base,{...a,next:7},{...a,message:'yes'},{...a,effort:-1},{...a,discomfort:11},{...a,c:15},{...a,date:'2026-02-31T10:10'},{...legacy,n:0},{...legacy,counts:[4,1,1,0,0,0]}]){
  assert.throws(()=>merge(log,{...file,sessions:[bad]}))
 }
 assert.throws(()=>merge(log,{...file,sessions:Array(501).fill(a)}));
@@ -43,3 +43,23 @@ for(const [p,n,m,one,pooled,gap] of [[.5,10,2,[2,8],[6,14],5],[.05,5,1,[0,1],[0,
  assert.deepEqual(sampling(p,n,m),{one,pooled,gap})
 }
 console.log('Wilson, pair prompts, messages and sampling checks passed.');
+const {week,group,summarize,compareGroups}=require('./patterns.js');
+const thresholds=[.78,.79,.83,.7,.77];
+const sums=summarize([{p:[.78,.1,.9,0,0]},{p:[0,.1,0,0,.8]},{p:null},{p:[NaN,0,0,0,0]}],thresholds);
+assert.deepEqual(sums,{n:2,counts:[1,1,0,1,0,1]});
+assert.equal(summarize([{p:null}],thresholds),null);
+assert.equal(week('2027-01-03T23:59'),'2026-12-28');
+assert.equal(week('2027-01-04T00:00'),'2027-01-04');
+const x=clean({...base,...sums,c:10,avoid:0,comfort:10});
+const y=clean({...base,c:10,n:1,counts:[1,1,0,0,0,0]});
+const z=clean({...base,c:10,comfort:0,avoid:1});
+assert.equal(clean({...base,avoid:0}).avoid,0);
+assert.throws(()=>clean({...base,avoid:2}));
+assert.throws(()=>clean({...base,comfort:-1}));
+assert.deepEqual(group([x,y,z],'week','comfort',0),[{title:'2026-12-14',total:3,averageRating:5,avg:75,n:2,m:2}]);
+assert.equal(group([x,y,z],'day','effort',1)[0].averageRating,null);
+assert.equal(group([x,y,z],'situation','satisfaction',5)[0].avg,25);
+assert.deepEqual(merge([],{format:'SP-log-v3',model:'v3',sessions:[x,y,z]}),[x,y,z]);
+assert.match(compareGroups([x,y,z],'comfort',0,'test',true),/single pair/);
+assert.match(compareGroups([x,{...x,c:1},x,{...x,c:1},z],'comfort',0,'test',true),/50.0%/);
+console.log('Situation summaries, missing data, event overlap, exports and Monday-based weeks passed.');

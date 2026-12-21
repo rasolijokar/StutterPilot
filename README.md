@@ -12,6 +12,8 @@ An open research platform for stuttering detection, speech variability, and disf
 
 The live studio adds synchronized sample playback, assisted review, printable reports and interactive guest-level comparisons. The web updates on `main` use the archived detector and results.
 
+**Compare speaking situations** · In [Analyze speech](https://rasolijokar.github.io/stutterpilot/#lab), choose a situation, record or open an English sample and select **Add to my journal**. Repeat in a different setting. In [My variability](https://rasolijokar.github.io/stutterpilot/#tracker), compare your ratings with marked windows by situation, day or week. Try **View example** without uploading anything. Export your private log before closing the tab. These changes on `main` extend the archived interface. The benchmark does not establish accuracy for tracking change within one speaker.
+
 **Primary result** · Across 40 inferred guests with at least eight test clips, agreement between StutterPilot’s calibrated clip rates and listener majority rates was **ICC 0.65 (95% CI 0.47–0.80)**. The held-out test included 668 clips from 55 inferred guests. These rates describe three-second windows. Clinical validation against percent syllables stuttered remains future work.
 
 **How much disfluency survives transcription?** Listen to an English sample, move between three-second windows, and compare the StutterPilot ASR draft with the unadapted baseline and the reference. You can also review your own non-sensitive audio locally in a compatible browser.
